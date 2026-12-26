@@ -1,21 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Apex Care Pathology Lab | Accurate Diagnostics & Home Collection</title>
+  <title>Shradha Clinical Laboratory | Surat</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --primary: #0b63ce;
-      --primary-dark: #084a9c;
+      --primary-dark: #084a9b;
       --secondary: #0f9d7a;
+      --whatsapp: #25d366;
       --bg: #f6f9fc;
       --card: #ffffff;
       --text: #1b2a41;
-      --muted: #5c6f84;
+      --muted: #5c6c84;
       --border: #e3ebf3;
     }
 
@@ -24,112 +24,131 @@
       font-family: 'Inter', sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.5;
     }
-    a { text-decoration: none; color: inherit; }
 
-    /* Navbar */
+    /* Header */
     header {
-      background: var(--card);
+      background: #fff;
       border-bottom: 1px solid var(--border);
       position: sticky;
       top: 0;
       z-index: 100;
     }
     .nav {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 14px 20px;
+      max-width: 1100px;
+      margin: auto;
+      padding: 12px 16px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      flex-wrap: wrap;
       gap: 10px;
     }
     .logo {
-      font-size: 1.25rem;
-      font-weight: 700;
+      font-size: 1.1rem;
+      font-weight: 800;
       color: var(--primary);
+      text-decoration: none;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
-    .nav-links a:hover { color: var(--primary); }
-
-    /* Buttons */
     .btn {
       display: inline-block;
-      padding: 12px 22px;
-      border-radius: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
       font-weight: 600;
+      text-decoration: none;
       cursor: pointer;
       border: none;
+      font-size: 0.92rem;
       transition: 0.2s;
-      font-size: 0.95rem;
+      text-align: center;
     }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-dark); }
-    .btn-whatsapp { background: #16a34a; color: #fff; }
-    .btn-whatsapp:hover { background: #15803d; }
+    .btn-wa { background: var(--whatsapp); color: #fff; }
+    .btn-wa:hover { opacity: 0.92; }
     .btn-outline {
-      background: transparent;
-      border: 1.5px solid var(--primary);
+      background: #fff;
       color: var(--primary);
+      border: 1.5px solid var(--primary);
     }
+
+    /* Container */
+    .container { max-width: 1100px; margin: auto; padding: 0 16px; }
 
     /* Hero */
     .hero {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 56px 20px 44px;
+      padding: 36px 0 28px;
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 32px;
-      align-items: center;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: start;
     }
     .badge {
       display: inline-block;
-      background: #e6f2ff;
+      background: #e8f1fc;
       color: var(--primary);
-      font-weight: 600;
-      font-size: 0.85rem;
-      padding: 6px 12px;
-      border-radius: 20px;
-      margin-bottom: 14px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 99px;
+      margin-bottom: 12px;
     }
     .hero h1 {
-      font-size: 2.3rem;
+      font-size: 2rem;
       line-height: 1.2;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
+      color: var(--text);
     }
     .hero p {
       color: var(--muted);
-      margin-bottom: 24px;
-      font-size: 1.05rem;
+      margin-bottom: 16px;
+      font-size: 0.98rem;
     }
-    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .hero-card {
-      background: var(--card);
-      padding: 26px;
-      border-radius: 16px;
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .info-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    .chip {
+      background: #fff;
       border: 1px solid var(--border);
-      box-shadow: 0 10px 25px rgba(11, 99, 206, 0.06);
+      padding: 10px 12px;
+      border-radius: 12px;
+      font-size: 0.85rem;
     }
-    .hero-card h3 { margin-bottom: 14px; font-size: 1.2rem; }
+    .chip strong { display: block; color: var(--text); margin-bottom: 2px; }
+    .chip span { color: var(--muted); }
+
+    /* Card */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(15, 42, 74, 0.04);
+    }
+    .card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+    }
 
     /* Form */
     .form-group { margin-bottom: 12px; }
     .form-group label {
       display: block;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
+      color: var(--text);
     }
     .form-group input,
     .form-group select,
@@ -137,108 +156,105 @@
       width: 100%;
       padding: 10px 12px;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       outline: none;
     }
     .form-group input:focus,
     .form-group select:focus,
-    .form-group textarea:focus { border-color: var(--primary); }
+    .form-group textarea:focus {
+      border-color: var(--primary);
+    }
 
     /* Sections */
-    section {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 46px 20px;
-    }
+    section { padding: 34px 0; }
     .section-title {
       text-align: center;
-      margin-bottom: 28px;
+      margin-bottom: 22px;
     }
-    .section-title h2 { font-size: 1.85rem; margin-bottom: 6px; }
-    .section-title p { color: var(--muted); }
+    .section-title h2 { font-size: 1.55rem; margin-bottom: 6px; }
+    .section-title p { color: var(--muted); font-size: 0.94rem; }
 
-    /* Search & Tests Grid */
-    .search-box {
+    /* Search box */
+    .search-wrap {
       max-width: 480px;
-      margin: 0 auto 24px;
+      margin: 0 auto 20px;
     }
-    .search-box input {
+    .search-wrap input {
       width: 100%;
-      padding: 12px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      font-size: 1rem;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-size: 0.95rem;
       background: #fff;
     }
-    .grid-3 {
+
+    /* Tests grid */
+    .tests-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .test-cat h3 {
+      font-size: 1.02rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .test-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .test-list li {
+      background: #f1f6fc;
+      color: #243b5a;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 5px 9px;
+      border-radius: 8px;
+      border: 1px solid #dfeaf6;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 18px;
     }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
-    }
-    .test-tag {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--secondary);
-      background: #e6f7f2;
-      display: inline-block;
-      padding: 3px 10px;
-      border-radius: 12px;
-      margin-bottom: 8px;
-    }
-    .card h3 { font-size: 1.1rem; margin-bottom: 6px; }
-    .card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
-    .price-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border);
-    }
-    .price { font-weight: 700; color: var(--primary); font-size: 1.05rem; }
-
-    /* Location */
-    .location-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: 24px;
-      align-items: stretch;
-    }
-    .map-frame {
-      width: 100%;
-      min-height: 300px;
-      border: 0;
-      border-radius: 14px;
-    }
+    .contact-item { margin-bottom: 12px; font-size: 0.93rem; }
+    .contact-item strong { display: block; color: var(--text); }
+    .contact-item a { color: var(--primary); text-decoration: none; font-weight: 600; }
 
     /* Reviews */
-    .stars { color: #f59e0b; font-size: 1.05rem; margin-bottom: 6px; }
-    .reviewer { font-weight: 600; margin-top: 10px; font-size: 0.9rem; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .stars { color: #f5a623; font-size: 1rem; margin-bottom: 6px; }
+    .review-text { font-size: 0.9rem; color: var(--muted); margin-bottom: 10px; }
+    .reviewer { font-size: 0.86rem; font-weight: 700; color: var(--text); }
 
     /* Footer */
     footer {
-      background: #102033;
+      background: #102038;
       color: #cbd5e1;
       text-align: center;
-      padding: 26px 20px;
-      margin-top: 30px;
-      font-size: 0.9rem;
+      padding: 20px 16px;
+      font-size: 0.85rem;
+      margin-top: 20px;
     }
-    footer strong { color: #fff; }
 
+    /* Responsive */
     @media (max-width: 820px) {
-      .hero, .location-grid { grid-template-columns: 1fr; }
-      .hero h1 { font-size: 1.85rem; }
-      .nav-links { display: none; }
+      .hero, .contact-grid { grid-template-columns: 1fr; }
+      .info-chips { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 1.65rem; }
     }
   </style>
 </head>
@@ -247,251 +263,237 @@
   <!-- Header -->
   <header>
     <div class="nav">
-      <div class="logo">🧪 Apex Care Pathology Lab</div>
-      <nav class="nav-links">
-        <a href="#tests">Tests</a>
-        <a href="#book">Book Visit</a>
-        <a href="#location">Location</a>
-        <a href="#reviews">Reviews</a>
-      </nav>
-      <a href="#book" class="btn btn-primary" style="padding: 8px 16px;">Book Test</a>
+      <a href="#" class="logo">🧪 Shradha Clinical Laboratory</a>
+      <a href="#book" class="btn btn-primary">Book Test</a>
     </div>
   </header>
 
-  <!-- Hero + Quick Booking Form -->
-  <div class="hero">
-    <div>
-      <span class="badge">✔ Fast, Reliable & Hygienic Sample Collection</span>
-      <h1>Trusted Pathology & Diagnostic Lab in Surat</h1>
-      <p>
-        Book your lab visit or home sample collection online in seconds. Accurate blood tests, health packages, and friendly service.
-        <br><strong>Timings:</strong> Mon – Sun, 7:00 AM to 10:00 PM
-      </p>
-      <div class="hero-actions">
-        <a href="#tests" class="btn btn-primary">Explore Tests</a>
-        <a href="https://wa.me/919876543210?text=Hello%2C%20I%20want%20to%20enquire%20about%20a%20lab%20test." target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+  <!-- Hero & Booking -->
+  <div class="container">
+    <div class="hero">
+      <div>
+        <span class="badge">Udhana, Surat • Trusted Pathology Lab</span>
+        <h1>Shradha Clinical Laboratory</h1>
+        <p>Accurate blood, urine, stool, serological & specialty diagnostic tests in Udhana, Surat. Book your lab visit or inquire on WhatsApp in seconds.</p>
+        <div class="hero-actions">
+          <a href="#tests" class="btn btn-outline">View All Tests</a>
+          <a href="https://wa.me/919825139404?text=Hello%20Shradha%20Clinical%20Laboratory%2C%20I%20want%20to%20book%20a%20test." target="_blank" class="btn btn-wa">WhatsApp Now</a>
+        </div>
+        <div class="info-chips">
+          <div class="chip">
+            <strong>Lab Head / Owner</strong>
+            <span>B.S. Mahajan • 9825139404</span>
+          </div>
+          <div class="chip">
+            <strong>Lab Landline</strong>
+            <span>0261-2272311</span>
+          </div>
+          <div class="chip">
+            <strong>Mon – Sat Timings</strong>
+            <span>8:30 AM to 8:30 PM</span>
+          </div>
+          <div class="chip">
+            <strong>Sunday Timings</strong>
+            <span>9:00 AM to 1:00 PM</span>
+          </div>
+        </div>
       </div>
-    </div>
 
-    <div class="hero-card" id="book">
-      <h3>📅 Book Lab Visit / Home Collection</h3>
-      <form id="bookingForm">
-        <div class="form-group">
-          <label for="patientName">Patient Name</label>
-          <input type="text" id="patientName" placeholder="e.g. Rahul Patel" required />
-        </div>
-        <div class="form-group">
-          <label for="patientPhone">Mobile Number</label>
-          <input type="tel" id="patientPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required />
-        </div>
-        <div class="form-group">
-          <label for="testSelect">Select Test / Package</label>
-          <select id="testSelect" required>
-            <option value="">-- Choose a test --</option>
-            <option>CBC (Complete Blood Count)</option>
-            <option>Blood Sugar (Fasting / PP)</option>
-            <option>Thyroid Profile (T3, T4, TSH)</option>
-            <option>Lipid Profile</option>
-            <option>LFT (Liver Function Test)</option>
-            <option>KFT (Kidney Function Test)</option>
-            <option>Full Body Checkup Package</option>
-            <option>Other Test (Will mention on WhatsApp)</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="visitDate">Preferred Date & Time</label>
-          <input type="text" id="visitDate" placeholder="e.g. Tomorrow, 8:30 AM" required />
-        </div>
-        <div class="form-group">
-          <label for="visitType">Visit Type</label>
-          <select id="visitType">
-            <option>Lab Visit</option>
-            <option>Home Sample Collection</option>
-          </select>
-        </div>
-        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">Confirm Booking on WhatsApp</button>
-      </form>
+      <!-- Booking Form -->
+      <div class="card" id="book">
+        <h2>📅 Book Lab Visit / Test</h2>
+        <form onsubmit="sendBooking(event)">
+          <div class="form-group">
+            <label>Patient Name</label>
+            <input type="text" id="pName" placeholder="e.g. Rahul Patel" required />
+          </div>
+          <div class="form-group">
+            <label>Mobile Number</label>
+            <input type="tel" id="pPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required />
+          </div>
+          <div class="form-group">
+            <label>Test Name(s)</label>
+            <input type="text" id="pTest" placeholder="e.g. CBC, Sugar, Thyroid, Lipid Profile" required />
+          </div>
+          <div class="form-group">
+            <label>Preferred Date & Time</label>
+            <input type="text" id="pDate" placeholder="e.g. Tomorrow morning 9 AM" />
+          </div>
+          <button type="submit" class="btn btn-wa" style="width:100%;">Send Booking on WhatsApp</button>
+        </form>
+      </div>
     </div>
   </div>
 
-  <!-- Tests & Packages -->
-  <section id="tests">
-    <div class="section-title">
-      <h2>Available Tests & Health Packages</h2>
-      <p>Search any blood test below to check preparation info and pricing.</p>
-    </div>
-
-    <div class="search-box">
-      <input type="text" id="testSearch" placeholder="Search test name (e.g. CBC, Thyroid, Sugar)..." />
-    </div>
-
-    <div class="grid-3" id="testGrid">
-      <div class="card test-item" data-name="cbc complete blood count fever infection">
-        <span class="test-tag">Blood Test</span>
-        <h3>CBC (Complete Blood Count)</h3>
-        <p>Checks hemoglobin, WBC, platelets, and overall blood health. No fasting required.</p>
-        <div class="price-row">
-          <span class="price">₹250</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
-        </div>
+  <!-- Tests Section -->
+  <section id="tests" style="background:#fff; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="section-title">
+        <h2>All Available Tests</h2>
+        <p>Search any test below or browse by category</p>
+      </div>
+      <div class="search-wrap">
+        <input type="text" id="testSearch" placeholder="🔍 Search test (e.g. CBC, Thyroid, Dengue, Vitamin D3)..." onkeyup="filterTests()" />
       </div>
 
-      <div class="card test-item" data-name="blood sugar fasting pp glucose diabetes">
-        <span class="test-tag">Diabetes</span>
-        <h3>Blood Sugar (Fasting / PP)</h3>
-        <p>Measures blood glucose levels. 8–10 hours fasting required for Fasting Sugar.</p>
-        <div class="price-row">
-          <span class="price">₹100</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
+      <div class="tests-grid" id="testsGrid">
+        <div class="card test-cat">
+          <h3>Routine Test</h3>
+          <ul class="test-list">
+            <li>CBC</li><li>CBC M.P</li><li>ESR</li><li>Malarial Parasite (M.P.)</li>
+            <li>Bl. Group & Rh. Type</li><li>BT, CT</li><li>Prothrombin Time (P.T)</li>
+            <li>PTTK</li><li>Platelet Count</li><li>AEC Count</li>
+            <li>Haemoglobin (Hb)</li><li>Retic Count</li><li>RBC Indices</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="card test-item" data-name="thyroid profile t3 t4 tsh">
-        <span class="test-tag">Hormone</span>
-        <h3>Thyroid Profile (T3, T4, TSH)</h3>
-        <p>Evaluates thyroid gland function. Morning sample recommended.</p>
-        <div class="price-row">
-          <span class="price">₹450</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
+        <div class="card test-cat">
+          <h3>Biochemical Test</h3>
+          <ul class="test-list">
+            <li>Fasting Blood Sugar (FBS)</li><li>Post-Prandial Blood Sugar (PPBS)</li>
+            <li>Random Blood Sugar (RBS)</li><li>S. Creatinine</li><li>Bl. Urea</li>
+            <li>B.U.N.</li><li>S. Cholesterol</li><li>S.G.P.T.</li><li>S.G.O.T.</li>
+            <li>S. Bilirubin</li><li>S. Triglyceride</li><li>S. Acid Phosphatase</li>
+            <li>S. Alkaline Phosphatase</li><li>S. Lipid Profile</li><li>S. L.F.T.</li>
+            <li>S. Cholinesterase</li><li>S. Amylase</li><li>S. Uric Acid</li>
+            <li>S. Calcium</li><li>S. Electrolyte</li><li>S. Phosphorus</li>
+            <li>L.D.H.</li><li>S. Protein</li><li>S. Acetone</li>
+            <li>Troponin - T</li><li>CPK NAC</li><li>CPK MB</li><li>HbA1c</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="card test-item" data-name="lipid profile cholesterol heart">
-        <span class="test-tag">Heart Care</span>
-        <h3>Lipid Profile</h3>
-        <p>Checks total cholesterol, HDL, LDL, and triglycerides. 10–12 hrs fasting required.</p>
-        <div class="price-row">
-          <span class="price">₹500</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
+        <div class="card test-cat">
+          <h3>Urine & Stool Examination</h3>
+          <ul class="test-list">
+            <li>Urine - R/m</li><li>Urine - BS/BP</li><li>Urine - Alb/Sug.</li>
+            <li>Urine Pregnancy Test</li><li>Urine - C/S</li>
+            <li>Stool - R/m</li><li>Stool - C/S</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="card test-item" data-name="lft liver function test sgpt sgot bilirubin">
-        <span class="test-tag">Organ Health</span>
-        <h3>LFT (Liver Function Test)</h3>
-        <p>Measures bilirubin, SGOT, SGPT, and proteins to assess liver health.</p>
-        <div class="price-row">
-          <span class="price">₹550</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
+        <div class="card test-cat">
+          <h3>Serological Test</h3>
+          <ul class="test-list">
+            <li>H.I.V.</li><li>C. Reactive Protein (CRP)</li><li>A.S.O. Titer</li>
+            <li>R.A. Test</li><li>S. Widal</li><li>S. VDRL</li>
+            <li>Semen Analysis</li><li>Mantoux Test</li><li>TPHA</li><li>HBS Ag.</li>
+          </ul>
         </div>
-      </div>
 
-      <div class="card test-item" data-name="full body checkup package health">
-        <span class="test-tag">Popular Package</span>
-        <h3>Full Body Checkup</h3>
-        <p>Includes CBC, Sugar, Thyroid, Lipid, LFT, KFT, and Urine Routine.</p>
-        <div class="price-row">
-          <span class="price">₹1,499</span>
-          <a href="#book" class="btn-outline" style="padding: 5px 12px; border-radius: 6px; font-size: 0.85rem;">Book</a>
+        <div class="card test-cat">
+          <h3>Sputum & Other Tests</h3>
+          <ul class="test-list">
+            <li>Sputum For AFB</li><li>Sputum For C/S</li><li>T3, T4, TSH</li>
+            <li>FT3, FT4</li><li>TB IgG, IgM</li><li>Dengue IgG IgM</li>
+            <li>S. Prolactin</li><li>FSH LH</li><li>Torch</li>
+            <li>Western Blot HIV</li><li>G6PD</li><li>Typhi Dot</li>
+            <li>Vit. B12</li><li>Vit. D3</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Location Section -->
-  <section id="location">
-    <div class="section-title">
-      <h2>Visit Our Lab</h2>
-      <p>Easy to reach location with clean and comfortable waiting area.</p>
-    </div>
-
-    <div class="location-grid">
-      <div class="card" style="display: flex; flex-direction: column; justify-content: center; gap: 12px;">
-        <h3>📍 Lab Address</h3>
-        <p style="font-size: 0.98rem; color: var(--text);">
-          Shop No. 12, Ground Floor, Main Road,<br>
-          Dindoli, Surat, Gujarat – 394210
-        </p>
-        <p><strong>🕒 Timings:</strong> Mon – Sun, 7:00 AM – 10:00 PM</p>
-        <p><strong>📞 Phone:</strong> +91 98765 43210</p>
-        <p style="font-size: 0.85rem; color: var(--muted);">
-          *Note: Reports are provided directly at the lab counter or via verified WhatsApp. Public report upload is not available on this website for patient privacy.
-        </p>
-        <a href="https://maps.google.com/?q=Dindoli,Surat,Gujarat" target="_blank" class="btn btn-primary" style="text-align: center;">Open in Google Maps</a>
+  <!-- Location & Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Location & Contact</h2>
+        <p>Visit us at Udhana Main Road, Surat</p>
       </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h2>Contact Details</h2>
+          <div class="contact-item">
+            <strong>Lab Boss / Head:</strong>
+            B.S. Mahajan
+          </div>
+          <div class="contact-item">
+            <strong>Mobile / WhatsApp:</strong>
+            <a href="tel:9825139404">+91 98251 39404</a>
+          </div>
+          <div class="contact-item">
+            <strong>Lab Landline Number:</strong>
+            <a href="tel:02612272311">0261-2272311</a>
+          </div>
+          <div class="contact-item">
+            <strong>Address:</strong>
+            Shradha Clinical Laboratory, 303, Doctor's House (3rd Floor), Above Sumeet Hospital, Opposite Bapji Bhakta Mandal, Udhana Main Rd, Udhana Teen Rasta, Udhana Village, Udhana, Surat, Gujarat 394210
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shradha+Clinical+Laboratory+Doctors+House+Udhana+Main+Rd+Surat+394210" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+        </div>
 
-      <iframe
-        class="map-frame"
-        loading="lazy"
-        allowfullscreen
-        referrerpolicy="no-referrer-when-downgrade"
-        src="https://www.google.com/maps?q=Dindoli,Surat,Gujarat&output=embed">
-      </iframe>
+        <div class="card" style="padding:10px;">
+          <iframe
+            title="Shradha Clinical Laboratory Location"
+            width="100%"
+            height="280"
+            style="border:0; border-radius:12px;"
+            loading="lazy"
+            src="https://maps.google.com/maps?q=Shradha+Clinical+Laboratory+Doctors+House+Udhana+Main+Rd+Surat+394210&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Reviews Section -->
-  <section id="reviews">
-    <div class="section-title">
-      <h2>Patient Reviews</h2>
-      <p>What our patients say about our service and accuracy.</p>
-    </div>
-
-    <div class="grid-3">
-      <div class="card">
-        <div class="stars">★★★★★</div>
-        <p>"Very clean lab and polite staff. Sample collection was painless and I got my report on time."</p>
-        <div class="reviewer">— Mahesh S.</div>
+  <section id="reviews" style="background:#fff; border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="section-title">
+        <h2>Patient Reviews</h2>
+        <p>Trusted by families across Udhana, Surat</p>
       </div>
-      <div class="card">
-        <div class="stars">★★★★★</div>
-        <p>"Booked home collection on WhatsApp for my parents. Technician arrived right on time."</p>
-        <div class="reviewer">— Priya P.</div>
+      <div class="reviews-grid">
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Fast and accurate blood test reports. Staff is very polite and cooperative."</p>
+          <div class="reviewer">— Rajesh Patel</div>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Good service and clean lab. Very convenient location near Udhana Teen Rasta."</p>
+          <div class="reviewer">— Sneha Deshmukh</div>
+        </div>
+        <div class="card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Timely reports and reasonable charges. Recommended for routine checkups."</p>
+          <div class="reviewer">— Amit Sharma</div>
+        </div>
       </div>
-      <div class="card">
-        <div class="stars">★★★★★</div>
-        <p>"Affordable rates compared to big chains and very helpful explanation of fasting rules."</p>
-        <div class="reviewer">— Amit D.</div>
+      <div style="text-align:center;">
+        <a href="https://wa.me/919825139404?text=Hello%2C%20I%20would%20like%20to%20share%20my%20review%20for%20Shradha%20Clinical%20Laboratory%3A%20" target="_blank" class="btn btn-outline">Share Your Review on WhatsApp</a>
       </div>
-    </div>
-
-    <div style="text-align: center; margin-top: 24px;">
-      <!-- Apne Google Business Profile ka Review Link yahan daal dena -->
-      <a href="https://maps.google.com/?q=Dindoli,Surat,Gujarat" target="_blank" class="btn btn-outline">⭐ Write a Review on Google</a>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer>
-    <p>© 2026 <strong>Apex Care Pathology Lab</strong>. All rights reserved.</p>
-    <p style="margin-top: 6px; font-size: 0.85rem;">Dindoli, Surat • Accurate Diagnostics • Friendly Service</p>
+    © 2026 Shradha Clinical Laboratory, Udhana, Surat • Managed by B.S. Mahajan
   </footer>
 
-  <!-- JavaScript for Search & WhatsApp Booking -->
   <script>
-    // Change this number to your lab's WhatsApp number (with 91, no + or spaces)
-    const WHATSAPP_NUMBER = "919876543210";
-
-    // WhatsApp Booking Form Submit
-    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+    function sendBooking(e) {
       e.preventDefault();
-      const name = document.getElementById("patientName").value.trim();
-      const phone = document.getElementById("patientPhone").value.trim();
-      const test = document.getElementById("testSelect").value;
-      const date = document.getElementById("visitDate").value.trim();
-      const type = document.getElementById("visitType").value;
+      const name = document.getElementById('pName').value.trim();
+      const phone = document.getElementById('pPhone').value.trim();
+      const test = document.getElementById('pTest').value.trim();
+      const date = document.getElementById('pDate').value.trim() || 'Not specified';
+      const msg = `Hello Shradha Clinical Laboratory,%0A*New Test Booking*%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ATest(s): ${encodeURIComponent(test)}%0APreferred Time: ${encodeURIComponent(date)}`;
+      window.open(`https://wa.me/919825139404?text=${msg}`, '_blank');
+    }
 
-      const message =
-        `Hello, I want to book a lab test:\n` +
-        `• Name: ${name}\n` +
-        `• Mobile: ${phone}\n` +
-        `• Test: ${test}\n` +
-        `• Date/Time: ${date}\n` +
-        `• Visit Type: ${type}`;
-
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-      window.open(url, "_blank");
-    });
-
-    // Live Test Search Filter
-    document.getElementById("testSearch").addEventListener("input", function () {
-      const query = this.value.toLowerCase();
-      document.querySelectorAll(".test-item").forEach(function (card) {
-        const text = card.getAttribute("data-name") + " " + card.innerText.toLowerCase();
-        card.style.display = text.includes(query) ? "block" : "none";
+    function filterTests() {
+      const q = document.getElementById('testSearch').value.toLowerCase();
+      document.querySelectorAll('.test-cat').forEach(cat => {
+        let found = false;
+        cat.querySelectorAll('li').forEach(li => {
+          const match = li.textContent.toLowerCase().includes(q);
+          li.style.display = match ? 'inline-block' : 'none';
+          if (match) found = true;
+        });
+        cat.style.display = found ? 'block' : 'none';
       });
-    });
+    }
   </script>
-
 </body>
 </html>
